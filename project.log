@@ -78,3 +78,294 @@
 2026-01-22 21:21:04 | INFO | P02 | WROTE file: case_03.txt
 2026-01-22 21:21:04 | INFO | P02 | Waiting 1 seconds...
 2026-01-22 21:21:05 | INFO | P02 | END main()
+2026-01-23 18:28:36 | INFO | P02 | === RUN START ===
+2026-01-23 18:28:36 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 18:28:36 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 18:28:36 | INFO | P02 | python=3.14.2
+2026-01-23 18:28:36 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 18:28:36 | INFO | P02 | shell=zsh
+2026-01-23 18:28:36 | INFO | P02 | cwd=.
+2026-01-23 18:28:36 | INFO | P02 | github_actions=False
+2026-01-23 18:28:36 | INFO | P02 | START main()
+2026-01-23 18:28:36 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 18:28:36 | INFO | P02 | Starting year: 2023
+2026-01-23 18:28:36 | INFO | P02 | Ending year: 2026
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 18:28:36 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 18:28:36 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_dog.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_cat.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_fish.txt
+2026-01-23 18:28:36 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 18:28:36 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 18:28:36 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 18:28:36 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 18:28:36 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-23 18:28:36 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 18:28:36 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 18:28:36 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 18:28:36 | INFO | P02 | Number of files to create: 3
+2026-01-23 18:28:36 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 18:28:36 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:28:37 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 18:28:37 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:28:38 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 18:28:38 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:28:39 | INFO | P02 | END main()
+2026-01-23 18:39:18 | INFO | P02 | === RUN START ===
+2026-01-23 18:39:18 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 18:39:18 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 18:39:18 | INFO | P02 | python=3.14.2
+2026-01-23 18:39:18 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 18:39:18 | INFO | P02 | shell=zsh
+2026-01-23 18:39:18 | INFO | P02 | cwd=.
+2026-01-23 18:39:18 | INFO | P02 | github_actions=False
+2026-01-23 18:39:18 | INFO | P02 | START main()
+2026-01-23 18:39:18 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 18:39:18 | INFO | P02 | Starting year: 2023
+2026-01-23 18:39:18 | INFO | P02 | Ending year: 2026
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 18:39:18 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 18:39:18 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 18:39:18 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 18:39:18 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 18:39:18 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 18:39:18 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 18:39:18 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-23 18:39:18 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 18:39:18 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 18:39:18 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 18:39:18 | INFO | P02 | Number of files to create: 3
+2026-01-23 18:39:18 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 18:39:18 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:39:19 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 18:39:19 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:39:20 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 18:39:20 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:39:21 | INFO | P02 | END main()
+2026-01-23 18:44:01 | INFO | P02 | === RUN START ===
+2026-01-23 18:44:01 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 18:44:01 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 18:44:01 | INFO | P02 | python=3.14.2
+2026-01-23 18:44:01 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 18:44:01 | INFO | P02 | shell=zsh
+2026-01-23 18:44:01 | INFO | P02 | cwd=.
+2026-01-23 18:44:01 | INFO | P02 | github_actions=False
+2026-01-23 18:44:01 | INFO | P02 | START main()
+2026-01-23 18:44:01 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 18:44:01 | INFO | P02 | Starting year: 2023
+2026-01-23 18:44:01 | INFO | P02 | Ending year: 2026
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 18:44:01 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 18:44:01 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 18:44:01 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 18:44:01 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 18:44:01 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 18:44:01 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 18:44:01 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-23 18:44:01 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 18:44:01 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 18:44:01 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 18:44:01 | INFO | P02 | Number of files to create: 3
+2026-01-23 18:44:01 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 18:44:01 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:44:02 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 18:44:02 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:44:03 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 18:44:03 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:44:04 | INFO | P02 | END main()
+2026-01-23 18:45:06 | INFO | P02 | === RUN START ===
+2026-01-23 18:45:06 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 18:45:06 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 18:45:06 | INFO | P02 | python=3.14.2
+2026-01-23 18:45:06 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 18:45:06 | INFO | P02 | shell=zsh
+2026-01-23 18:45:06 | INFO | P02 | cwd=.
+2026-01-23 18:45:06 | INFO | P02 | github_actions=False
+2026-01-23 18:45:06 | INFO | P02 | START main()
+2026-01-23 18:45:06 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 18:45:06 | INFO | P02 | Starting year: 2023
+2026-01-23 18:45:06 | INFO | P02 | Ending year: 2026
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 18:45:06 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 18:45:06 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 18:45:06 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 18:45:06 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 18:45:06 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 18:45:06 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 18:45:06 | INFO | P02 | Pet list =['dog', 'cat', 'fish']
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: case_favorite_dog.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: case_favorite_cat.txt
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: case_favorite_fish.txt
+2026-01-23 18:45:06 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 18:45:06 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 18:45:06 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 18:45:06 | INFO | P02 | Number of files to create: 3
+2026-01-23 18:45:06 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 18:45:06 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:45:07 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 18:45:07 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:45:08 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 18:45:08 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 18:45:09 | INFO | P02 | END main()
+2026-01-23 19:05:54 | INFO | P02 | === RUN START ===
+2026-01-23 19:05:54 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 19:05:54 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 19:05:54 | INFO | P02 | python=3.14.2
+2026-01-23 19:05:54 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 19:05:54 | INFO | P02 | shell=zsh
+2026-01-23 19:05:54 | INFO | P02 | cwd=.
+2026-01-23 19:05:54 | INFO | P02 | github_actions=False
+2026-01-23 19:05:54 | INFO | P02 | START main()
+2026-01-23 19:05:54 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 19:05:54 | INFO | P02 | Starting year: 2023
+2026-01-23 19:05:54 | INFO | P02 | Ending year: 2026
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 19:05:54 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 19:05:54 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 19:05:54 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 19:05:54 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 19:05:54 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 19:05:54 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 19:05:54 | INFO | P02 | Worker list =['john', 'rafel', 'amy', 'sara']
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_hr_worker_john.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_hr_worker_rafel.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_hr_worker_amy.txt
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: brandon_hr_worker_sara.txt
+2026-01-23 19:05:54 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 19:05:54 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 19:05:54 | INFO | P02 | Waiting seconds between files: 1
+2026-01-23 19:05:54 | INFO | P02 | Number of files to create: 3
+2026-01-23 19:05:54 | INFO | P02 | WROTE file: case_01.txt
+2026-01-23 19:05:54 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 19:05:55 | INFO | P02 | WROTE file: case_02.txt
+2026-01-23 19:05:55 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 19:05:56 | INFO | P02 | WROTE file: case_03.txt
+2026-01-23 19:05:56 | INFO | P02 | Waiting 1 seconds...
+2026-01-23 19:05:57 | INFO | P02 | END main()
+2026-01-23 19:44:52 | INFO | P02 | === RUN START ===
+2026-01-23 19:44:52 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 19:44:52 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 19:44:52 | INFO | P02 | python=3.14.2
+2026-01-23 19:44:52 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 19:44:52 | INFO | P02 | shell=zsh
+2026-01-23 19:44:52 | INFO | P02 | cwd=.
+2026-01-23 19:44:52 | INFO | P02 | github_actions=False
+2026-01-23 19:44:52 | INFO | P02 | START main()
+2026-01-23 19:44:52 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 19:44:52 | INFO | P02 | Starting year: 2023
+2026-01-23 19:44:52 | INFO | P02 | Ending year: 2026
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 19:44:52 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 19:44:52 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 19:44:52 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 19:44:52 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 19:44:52 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 19:44:52 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 19:44:52 | INFO | P02 | Worker list =['john', 'rafel', 'amy', 'sara']
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_hr_worker_john.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_hr_worker_rafel.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_hr_worker_amy.txt
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_hr_worker_sara.txt
+2026-01-23 19:44:52 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 19:44:52 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 19:44:52 | INFO | P02 | Waiting seconds between files: 10
+2026-01-23 19:44:52 | INFO | P02 | Number of files to create: 5
+2026-01-23 19:44:52 | INFO | P02 | WROTE file: brandon_01.txt
+2026-01-23 19:44:52 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:45:02 | INFO | P02 | WROTE file: brandon_02.txt
+2026-01-23 19:45:02 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:45:12 | INFO | P02 | WROTE file: brandon_03.txt
+2026-01-23 19:45:12 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:45:22 | INFO | P02 | WROTE file: brandon_04.txt
+2026-01-23 19:45:22 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:45:32 | INFO | P02 | WROTE file: brandon_05.txt
+2026-01-23 19:45:32 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:45:42 | INFO | P02 | END main()
+2026-01-23 19:59:10 | INFO | P02 | === RUN START ===
+2026-01-23 19:59:10 | INFO | P02 | project=Automation: Creating Files with Repetition Patterns
+2026-01-23 19:59:10 | INFO | P02 | repo_dir=datafun-02-automation
+2026-01-23 19:59:10 | INFO | P02 | python=3.14.2
+2026-01-23 19:59:10 | INFO | P02 | os=Darwin 23.6.0
+2026-01-23 19:59:10 | INFO | P02 | shell=zsh
+2026-01-23 19:59:10 | INFO | P02 | cwd=.
+2026-01-23 19:59:10 | INFO | P02 | github_actions=False
+2026-01-23 19:59:10 | INFO | P02 | START main()
+2026-01-23 19:59:10 | INFO | P02 | START FUNCTION 1: create_files_from_numeric_range()
+2026-01-23 19:59:10 | INFO | P02 | Starting year: 2023
+2026-01-23 19:59:10 | INFO | P02 | Ending year: 2026
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: Brandon_year_2023.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: Brandon_year_2024.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: Brandon_year_2025.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: Brandon_year_2026.txt
+2026-01-23 19:59:10 | INFO | P02 | START FUNCTION 2: create_files_from_list()
+2026-01-23 19:59:10 | INFO | P02 | Restraunt list =['taco_bell', 'mc_donalds', 'wendys']
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_taco_bell.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_mc_donalds.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_wendys.txt
+2026-01-23 19:59:10 | INFO | P02 | START FUNCTION 3: create_files_using_list_comprehension()
+2026-01-23 19:59:10 | INFO | P02 | WHY: Use list comprehension to TRANSFORM a list into a new list.
+2026-01-23 19:59:10 | INFO | P02 | WHY: They are super compact list transformations.
+2026-01-23 19:59:10 | INFO | P02 | Read it as <do this logic> FOR each <item> IN <list>.
+2026-01-23 19:59:10 | INFO | P02 | Worker list =['john', 'rafel', 'amy', 'sara']
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_hr_worker_john.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_hr_worker_rafel.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_hr_worker_amy.txt
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_hr_worker_sara.txt
+2026-01-23 19:59:10 | INFO | P02 | START FUNCTION 4: create_files_periodically()
+2026-01-23 19:59:10 | INFO | P02 | WHY: Use while loop for REPETITIVE tasks with a WAIT or DELAY.
+2026-01-23 19:59:10 | INFO | P02 | Waiting seconds between files: 10
+2026-01-23 19:59:10 | INFO | P02 | Number of files to create: 5
+2026-01-23 19:59:10 | INFO | P02 | WROTE file: brandon_01.txt
+2026-01-23 19:59:10 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:59:20 | INFO | P02 | WROTE file: brandon_02.txt
+2026-01-23 19:59:20 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:59:30 | INFO | P02 | WROTE file: brandon_03.txt
+2026-01-23 19:59:30 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:59:40 | INFO | P02 | WROTE file: brandon_04.txt
+2026-01-23 19:59:40 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 19:59:50 | INFO | P02 | WROTE file: brandon_05.txt
+2026-01-23 19:59:50 | INFO | P02 | Waiting 10 seconds...
+2026-01-23 20:00:00 | INFO | P02 | END main()
